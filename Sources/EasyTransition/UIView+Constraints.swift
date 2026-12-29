@@ -21,7 +21,7 @@
 
 import UIKit
 
-private var installedConstraintsHandle: UInt8 = 0
+@MainActor private var installedConstraintsHandle: UInt8 = 0
 
 internal extension UIView
 {
