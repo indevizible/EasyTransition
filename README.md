@@ -19,44 +19,32 @@ EasyTransition is a simple library for make a transition in iOS.
 - [x] Blur Effect
 - [ ] In-Out transition direction
 
-## Limitation
-
-- This library can be compile with iOS 8.0+ but transition work on iOS 8.3+
-
 ## Requirements
-- Swift 2+ (use v.1.2)
-- Swift 3 (2.1)
-- iOS 8.3+
+- iOS 15+, Swift 6 toolchain (Xcode 16+)
+- Older projects: use 2.1 (Swift 4, iOS 8.3+) or 1.2 (Swift 2)
 
 ##  Installation
-You can install this library in 2 ways
+
+### Swift Package Manager
+
+In Xcode choose **File > Add Package Dependencies…** and enter `https://github.com/indevizible/EasyTransition`, or add it to your `Package.swift`:
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/indevizible/EasyTransition.git", from: "3.0.0")
+]
+```
 
 ### Manually
 
-Copy [EasyTransition.swift](EasyTransition/EasyTransition.swift) and [UIView+Constraints.swift](EasyTransition/UIView+Constraints.swift) to your project and give me some beer.
+Copy [EasyTransition.swift](Sources/EasyTransition/EasyTransition.swift) and [UIView+Constraints.swift](Sources/EasyTransition/UIView+Constraints.swift) to your project and give me some beer.
 
 ### CocoaPods
 
-[CocoaPods](http://cocoapods.org) is a dependency manager for Cocoa projects. You can install it with the following command:
-
-```bash
-$ gem install cocoapods
-```
-
-To integrate EasyTransition into your Xcode project using CocoaPods, specify it in your `Podfile`:
+CocoaPods trunk is read-only since December 2026, so 2.1 is the last version published there. To use 3.0 with CocoaPods, point to the repository:
 
 ```ruby
-source 'https://github.com/CocoaPods/Specs.git'
-platform :ios, '8.0'
-use_frameworks!
-
-pod 'EasyTransition', '~> 2.1'
-```
-
-Then, run the following command:
-
-```bash
-$ pod install
+pod 'EasyTransition', :git => 'https://github.com/indevizible/EasyTransition.git', :tag => '3.0.0'
 ```
 
 ### Carthage
@@ -73,7 +61,7 @@ $ brew install carthage
 To integrate EasyTransition into your Xcode project using Carthage, specify it in your `Cartfile`:
 
 ```ogdl
-github "indevizible/EasyTransition" ~> 2.1
+github "indevizible/EasyTransition" ~> 3.0
 ```
 
 Run `carthage update` to build the framework and drag the built `EasyTransition.framework` into your Xcode project.
